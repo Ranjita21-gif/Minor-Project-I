@@ -1,0 +1,382 @@
+.{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #f2f2f2;
+  color: #1a1a1a;
+}
+
+h2 {
+  text-align: center;
+}
+
+/* ============================
+   Login / Sign Up Page
+   ============================ */
+
+.box {
+  width: 350px;
+  background: lightgray;
+  margin: 50px auto;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.box label {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.box input {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  margin-top: 5px;
+  margin-bottom: 20px;
+}
+
+.google {
+  width: 100%;
+  padding: 12px;
+  background: deepskyblue;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.google:hover {
+  background: dodgerblue;
+  color: white;
+}
+
+.login {
+  width: 150px;
+  padding: 10px;
+  display: block;
+  margin: auto;
+  border: none;
+  border-radius: 5px;
+  background: white;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.login:hover {
+  background: black;
+  color: white;
+}
+
+/* ============================
+   Navigation Bar
+   ============================ */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ddd;
+  padding: 15px 30px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 22px;
+  margin-right: 20px;
+}
+
+.logo-link {
+  text-decoration: none;
+  color: inherit;
+}
+
+.nav-links {
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #1a1a1a;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-right input,
+#searchInput {
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  width: 180px;
+}
+
+.nav-right button,
+#searchBtn {
+  padding: 8px 16px;
+  border: 1px solid #333;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-right button:hover,
+#searchBtn:hover {
+  background-color: #eee;
+}
+
+
+.avatar {
+  background-color: #4dd0e1;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: #000;
+  flex-shrink: 0;
+}
+
+.small-avatar {
+  width: 40px;
+  height: 40px;
+  font-size: 14px;
+}
+
+.big-avatar {
+  width: 110px;
+  height: 110px;
+  font-size: 28px;
+}
+
+/* ============================
+   Home Page
+   ============================ */
+
+.search-box {
+  width: 95%;
+  margin: 40px auto;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px;
+  font-size: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.category {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 10px;
+  padding: 0 20px;
+}
+
+.category button {
+  width: 150px;
+  padding: 10px;
+  background: #ddd;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.category button:hover {
+  background: #ccc;
+}
+
+.movies {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: flex-start;  
+  gap: 60px;                    
+  max-width: 1100px;              
+  margin: 30px auto 0;            
+  padding: 0 20px 40px;
+}
+
+.left,
+.right {
+  width: 480px; 
+  min-width: 0;
+}
+
+.movie {
+  display: flex;
+  margin-top: 20px;
+  gap: 20px;
+}
+
+.poster {
+  width: 160px;   
+  height: 190px;      
+  background: #ddd;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.movie button {
+  padding: 10px 20px;
+  background: #ddd;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.movie button:hover {
+  background: #ccc;
+}
+
+/* ============================
+   Profile Page
+   ============================ */
+
+main {
+  max-width: 950px;
+  margin: 30px auto;
+  padding: 0 20px;
+  display: flex;
+  flex-direction: row;
+  gap: 25px;
+}
+
+.card {
+  background-color: white;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 25px;
+}
+
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.profile-info {
+  text-align: center;
+}
+
+.profile-info h2 {
+  font-size: 22px;
+}
+
+.subtitle {
+  font-weight: bold;
+  margin-top: 2px;
+}
+
+.joined-date {
+  margin-top: 5px;
+  font-size: 14px;
+  color: #333;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 15px;
+}
+
+.stat-box {
+  border: 1px solid #333;
+  border-radius: 6px;
+  text-align: center;
+  padding: 20px 10px;
+}
+
+.stat-box .icon {
+  font-size: 28px;
+  margin-bottom: 10px;
+  display: block;
+}
+
+.stat-box h3 {
+  font-size: 22px;
+  margin: 5px 0;
+}
+
+.stat-box p {
+  font-size: 14px;
+}
+
+.section-title {
+  margin-bottom: 15px;
+}
+
+.film-row {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.film-poster {
+  width: 200px;
+  height: 130px;
+  background-color: #d9d9d9;
+  border-radius: 4px;
+  flex-shrink: 0;
+}
+
+.film-details {
+  flex-grow: 1;
+}
+
+.film-details h4 {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.film-meta {
+  color: #555;
+  margin-bottom: 15px;
+}
+
+.film-rating {
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.stars {
+  font-size: 20px;
+  color: #f5c518;
+  letter-spacing: 2px;
+}
+
+#resumeBtn {
+  padding: 10px 20px;
+  border: 1px solid #333;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+#resumeBtn:hover {
+  background-color: #f0f0f0;
+}

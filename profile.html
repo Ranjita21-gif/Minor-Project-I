@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What2Watch - Profile</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo-link"><h1 class="logo">What2Watch</h1></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">Trending</a>
+      <a href="#">FAQ</a>
+    </nav>
+
+    <div class="nav-right">
+      <input type="text" id="searchInput" placeholder="Search" />
+      <button id="searchBtn">Search</button>
+      <div class="avatar small-avatar">RM</div>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="card profile-card">
+      <div class="profile-header">
+        <div class="avatar big-avatar">RM</div>
+        <div class="profile-info">
+          <h2>Ranjita Magar</h2>
+          <p class="subtitle">Movie Lover!</p>
+          <p class="joined-date">Joined on : <span id="joinedDate"></span></p>
+        </div>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-box">
+          <span class="icon">🎬</span>
+          <h3>142</h3>
+          <p>Films watched</p>
+        </div>
+        <div class="stat-box">
+          <span class="icon">⭐</span>
+          <h3>12</h3>
+          <p>In Watchlist</p>
+        </div>
+        <div class="stat-box">
+          <span class="icon">❤️</span>
+          <h3>42</h3>
+          <p>In Favourites</p>
+        </div>
+        <div class="stat-box">
+          <span class="icon">👍</span>
+          <h3>23</h3>
+          <p>Ratings Done</p>
+        </div>
+        <div class="stat-box">
+          <span class="icon">🕒</span>
+          <h3>182</h3>
+          <p>Hours watched</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="card continue-card">
+      <h3 class="section-title">Continue Watching</h3>
+
+      <div class="film-row">
+        <div class="film-poster"></div>
+
+        <div class="film-details">
+          <h4>Film title</h4>
+          <p class="film-meta">2022 . 2h 14m . Drama, Mystery</p>
+          <p class="film-desc">Description</p>
+        </div>
+
+        <div class="film-rating">
+          <div class="stars" id="starRating"></div>
+          <span id="ratingText">5/5</span>
+          <button id="resumeBtn">&#9654; Resume</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

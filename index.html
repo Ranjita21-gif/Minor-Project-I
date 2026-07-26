@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>What2Watch</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a href="index.html" class="logo-link"><h2 class="logo">What2Watch</h2></a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="#">Trending</a>
+      <a href="#">FAQ</a>
+    </nav>
+
+    <div class="nav-right">
+      <input type="text" id="search" placeholder="Search">
+      <button onclick="searchMovie()">Search</button>
+      <a href="profile.html"><div class="avatar small-avatar">RM</div></a>
+    </div>
+  </header>
+
+  <!-- Search Box -->
+  <div class="search-box">
+    <input type="text" placeholder="Search movies, genres, directors">
+  </div>
+
+  <!-- Category Buttons -->
+  <div class="category">
+    <button>All</button>
+    <button>Drama</button>
+    <button>Comedy</button>
+    <button>Sci-Fi</button>
+    <button>Documentary</button>
+  </div>
+
+  <!-- Movie Section -->
+  <main class="movies">
+
+    <section class="left">
+
+      <h2>Recommended for you</h2>
+
+      <div class="movie">
+        <div class="poster"></div>
+        <div>
+          <h3>Film Title</h3>
+          <p>Based on your recent watches</p>
+          <button>Watch Trailer</button>
+        </div>
+      </div>
+
+      <div class="movie">
+        <div class="poster"></div>
+        <div>
+          <h3>Film Title</h3>
+          <p>Based on your recent watches</p>
+          <button>Watch Trailer</button>
+        </div>
+      </div>
+
+    </section>
+
+    <section class="right">
+
+      <h2>Trending Movies</h2>
+
+      <div class="movie">
+        <div class="poster"></div>
+        <div>
+          <h3>Film Title</h3>
+          <p>Based on your recent watches</p>
+          <button>Watch Trailer</button>
+        </div>
+      </div>
+
+      <div class="movie">
+        <div class="poster"></div>
+        <div>
+          <h3>Film Title</h3>
+          <p>Based on your recent watches</p>
+          <button>Watch Trailer</button>
+        </div>
+      </div>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
